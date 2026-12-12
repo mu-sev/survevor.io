@@ -4811,7 +4811,7 @@
         });
       } else if (wid === 'devastator') {
         // أوميغا موازَنة: إطلاق أبطأ بنواة أثقل (0.28 ثانية تنزل إلى 0.14، 650 سرعة، 2.6× ضرر)
-        st.timer = Math.max(0.22, 0.36 - lvl * 0.028);
+        st.timer = Math.max(0.40, 0.50 - lvl * 0.028);
         const ang = target ? Math.atan2(target.y - player.y, target.x - player.x) : player.facing;
         player.facing = ang;
         player.recoil = 7;
